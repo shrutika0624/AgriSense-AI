@@ -1,4 +1,4 @@
-# PlantGuard — Crop Disease Prediction App
+# AGRISENSE-AI — Crop Disease Prediction App
 
 A deep-learning web app that identifies plant leaf diseases from a photo. Upload a leaf image and a
 convolutional neural network classifies it into one of **38 classes** (healthy + diseased) across 14
