@@ -52,7 +52,7 @@ Run whichever front-end you prefer — all three share the same model and class 
 ```bash
 streamlit run plantpredv2.py     # dark theme, single prediction + confidence
 streamlit run newplantpred.py    # light "field report", top-3 ranked candidates
-streamlit run plantpred.py       # original minimal v1 UI
+streamlit run agrisenseapp.py       # original minimal v1 UI
 ```
 
 Then open http://localhost:8501, pick **Disease Recognition** in the sidebar, upload a `.jpg`/`.jpeg`/
