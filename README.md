@@ -72,7 +72,7 @@ about 60 MB each, so the initial clone is ~120 MB.
 | [plant_classes.py](plant_classes.py) | **Shared registry.** The 38 class labels, model/asset paths, input size and label-formatting helpers. Imported by all three apps so the label order can never drift between them. |
 | [plantpredv2.py](plantpredv2.py) | **Dark theme.** Custom CSS, cards, radio nav, confidence score with a low-confidence warning. Launched by the dev container. |
 | [newplantpred.py](newplantpred.py) | **Light "field report" theme.** Redesigned: paper-like layout, **top-3 ranked candidates** with confidence bars, coverage listed from the shared registry. |
-| [plantpred.py](plantpred.py) | **v1 reference.** The original minimal UI — plain widgets, no CSS, single prediction. Deliberately left plain; only correctness fixes applied. |
+| [agrisenseapp.py](plantpred.py) | **v1 reference.** The original minimal UI — plain widgets, no CSS, single prediction. Deliberately left plain; only correctness fixes applied. |
 | [newplantclassification.ipynb](newplantclassification.ipynb) | Training notebook: data loading, two model definitions, training, evaluation, confusion matrix, single-image inference. |
 | [newplantdis.keras](newplantdis.keras) | Trained weights for `model2` (5 epochs) — the better-performing model. |
 | [trainedv3.keras](trainedv3.keras) | Trained weights for `model` (10 epochs). The notebook cell saves this one as `trainedv3.h5`; the committed `.keras` file was exported outside the recorded cells. |
